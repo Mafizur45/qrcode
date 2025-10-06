@@ -1,0 +1,199 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f2f2f2;
+  color: #1e293b;
+  min-height: 100vh;
+}
+
+/* Navbar / Header */
+.navbar {
+  background-color: #1e293b;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.price,
+.log {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.register-btn {
+  background-color: #00bfff;
+  color: white !important;
+  padding: 8px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.lang-flag {
+  width: 32px;
+  height: 20px;
+  border-radius: 3px;
+}
+
+/* Container */
+.container {
+  width: 500px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+.hum {
+  text-align: center;
+  color: gray;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/* Section Title */
+.data,
+.section-title {
+  background: #00bfff;
+  color: white;
+  padding: 5px 15px;
+  border-radius: 10px;
+  font-size: 16px;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+/* Labels and Inputs */
+label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #00bfff;
+  box-shadow: 0 0 0 2px rgba(0, 191, 255, 0.2);
+}
+
+/* Note Below Username */
+.note {
+  font-size: 13px;
+  color: #555;
+  margin-top: 5px;
+  line-height: 1.4;
+}
+
+/* Checkboxes */
+.checkbox {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #333;
+  line-height: 1.6;
+}
+
+.checkbox input[type="checkbox"] {
+  margin-right: 8px;
+  transform: scale(1.1);
+  vertical-align: middle;
+}
+
+/* Submit Button */
+button {
+  background: #00bfff;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 20px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+button:hover {
+  background-color: #009fd9;
+}
+
+/* Card Style */
+.card-body {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 6px 28px rgba(0, 0, 0, 0.05);
+  text-align: left;
+}
+
+.card label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.card input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-right {
+    flex-wrap: wrap;
+    margin-top: 10px;
+    gap: 10px;
+  }
+}
